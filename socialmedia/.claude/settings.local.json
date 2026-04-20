@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(cp -r /tmp/ecommerce-dashboard/* \"C:/Users/AbhijeetSingh2/Desktop/nichay/\")",
+      "Bash(cp /tmp/ecommerce-dashboard/.gitignore \"C:/Users/AbhijeetSingh2/Desktop/nichay/\")",
+      "Bash(npm install:*)",
+      "Bash(mkdir:*)",
+      "Bash(npx vite:*)",
+      "Bash(npx --yes create-vite@latest tempapp --template react)",
+      "Bash(cp -r tempapp/* .)",
+      "Bash(cp tempapp/.gitignore .)",
+      "Bash(cp tempapp/.eslintrc.cjs .)",
+      "Bash(rm -rf tempapp)"
+    ]
+  }
+}
